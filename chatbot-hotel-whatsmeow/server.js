@@ -386,7 +386,10 @@ async function processIncoming(payload) {
   /*
     Palavras que iniciam/reiniciam o menu.
   */
-  if (deveIniciar(normalized)) {
+ if (
+  deveIniciar(normalized) ||
+  (!session?.active && Number(session?.paused_until || 0) <= Date.now())
+) {
     await startSession(jid);
 
     console.log(
@@ -508,8 +511,9 @@ async function processIncoming(payload) {
 
   // Mensagens livres (nome, datas, dúvidas e dados de reserva)
   // ficam disponíveis para o atendimento humano sem resposta automática.
-  await endSession(jid);
-  await enviarTexto(numero, CONFIRMACAO_ATENDIMENTO);
+ await endSession(jid);
+await pauseForHuman(jid);
+await enviarTexto(numero, CONFIRMACAO_ATENDIMENTO);
 }
 
 app.get("/health", async (_req, res) => {
