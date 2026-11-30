@@ -57,14 +57,19 @@ Para que possamos dar prosseguimento ao atendimento, digite o número de uma das
 5. Cancelar reserva
 6. Finalizar chat`;
 
-const SOLICITACAO = `Por favor, diga seu nome, posto/graduação, qual o período pretendido e a quantidade de hóspedes.
+const SOLICITACAO = `🏨 *HOTEL DE TRÂNSITO 23º BI*
 
-Nossas reservas são realizadas com no máximo 1 mês de antecedência e no mínimo 48 horas.
+*SOLICITAÇÃO DE RESERVAS E DISPONIBILIDADE*
 
-Exemplo:
-Reservas para outubro podem ser realizadas a partir do dia 01 de setembro.
+Para consultar a disponibilidade dos apartamentos e realizar sua reserva, acesse nosso site:
 
-Assim que possível, um militar da nossa equipe irá verificar a disponibilidade.`;
+🌐 https://ht23bi.up.railway.app/
+
+Caso ainda não possua cadastro, crie sua conta para solicitar a reserva.
+
+Após realizar a solicitação, aguarde a análise e a confirmação da nossa equipe.
+
+Em caso de dúvidas ou dificuldades, nossa equipe estará à disposição para auxiliar.`;
 
 const VALORES = `Diária individual / duplo com vínculo / duplo sem vínculo
 
